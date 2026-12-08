@@ -3,3 +3,4 @@
 #subscription-userinfo: upload=29; download=12; total=10737418240000000; expire=2546249531
 #support-url: https://github.com/firmfox/Proxify
 #profile-web-page-url: https://github.com/firmfox/Proxify
+wireguard://IFipsiw6s6QnW%2Bo2q7NeZ9Te4ifN6HhhNFdkwEly7ns%3D@188.114.97.6:7281?address=172.16.0.2%2F32&presharedkey=&reserved=231%2C50%2C229&publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&mtu=1280#[🛜] @Firmfox [80-6479]
